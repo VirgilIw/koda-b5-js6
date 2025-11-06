@@ -8,4 +8,4 @@ const {
   },
 } = data;
 
-console.log(id, author, first);
+console.log(`id: ${id}, author: ${author}, tag: ${first}`);
